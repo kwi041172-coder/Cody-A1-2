@@ -9,8 +9,11 @@
 목적: 특정 날짜의 계절감과 행사를 고려한 최적의 여행지 추천 및 실시간 맛집 정보 제공
 
 주요 기능:
+
 AI 추천: Gemini LLM을 활용해 날짜에 어울리는 도시, 추천 이유, 행사 정보 생성
+
 실시간 데이터: 카카오 API를 통해 해당 도시의 실제 맛집 명칭과 주소 검색
+
 자동 리포트: 분석된 데이터를 보기 쉬운 Markdown 리포트와 분석용 JSON 데이터로 자동 저장
 
 🔑 **2. API 키 설정 방법**
@@ -34,6 +37,7 @@ AI 추천: Gemini LLM을 활용해 날짜에 어울리는 도시, 추천 이유,
 LLM_API_KEY=your_gemini_api_key_here
 KAKAO_API_KEY=your_kakao_rest_api_key_here
 ```
+
 ⚠️ **3. API 키 보안 주의사항 (필독)**
 
 | 항목 | 설명 |
